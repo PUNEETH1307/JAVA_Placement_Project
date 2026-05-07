@@ -160,7 +160,7 @@ applications (application_id, student_id, internship_id, applied_date, applicati
 
 ## Screenshots
 
-> Add screenshots of the running application here.
+>![alt text](<Smart Placement & Internship Management System - ATMECE 07-05-2026 09_57_07 AM.png>)
 
 ---
 
